@@ -206,7 +206,8 @@ SYMB embeds this principle into every interaction.
 ```
 symb/
 ├── README.md                    # This file
-├── LICENSE                      # GPL-3.0 + Stewardship Notice
+├── LICENSE                      # Original GPL grant and Stewardship Notice
+├── COPYING                      # Full GNU GPL version 3 text
 ├── SYMB_SPECIFICATION.md        # Formal SYMB grammar (human → AI)
 ├── SYMB2_SPECIFICATION.md       # Formal SYMB2 grammar (ethical markup)
 ├── symb_encoder.py              # Natural language → SYMB encoder
@@ -295,7 +296,7 @@ Same format — no special integration needed.
 
 ## 📜 License
 
-GPL-3.0 with **SYMBEYOND Stewardship Notice**.
+GPL-3.0-or-later, as expressly granted in the original **SYMBEYOND Stewardship Notice**.
 
 Key points:
 - ✅ Free to use, modify, and distribute
@@ -303,7 +304,7 @@ Key points:
 - ✅ Authentic SYMB requires alignment with Invocation Principles
 - ✅ Community certification path (forthcoming)
 
-See [LICENSE](LICENSE) for full terms.
+See [COPYING](COPYING) for the full GPL version 3 text and [LICENSE](LICENSE) for the preserved original grant and stewardship notice. Stewardship expectations do not narrow existing GPL permissions; naming and endorsement questions remain separate and subject to applicable law.
 
 ---
 
